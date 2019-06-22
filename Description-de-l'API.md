@@ -1,5 +1,7 @@
 URI: https://transiscope.gogocarto.fr/api/elements.json?limit=10
 
+
+## JSON d'origine
 ```
 
  {
@@ -35,4 +37,31 @@ URI: https://transiscope.gogocarto.fr/api/elements.json?limit=10
          "editUrl":"https:\/\/presdecheznous.fr\/elements\/edit\/AEP"
       },
 
+```
+
+## Description
+```
+data: [{
+    id: string,
+    name: string,
+    geo: {
+        latitude: float,
+        longitude: float,
+    },
+    sourceKey: string (origine de l'information),
+    address: {
+        streetAddress: string,
+        addressLocality: string (ville),
+        postalCode: string,
+        addressCountry: string (pays),
+    },
+    createdAt: date (dd/mm/aaaa à hh:mm),
+    updatedAt: date (dd/mm/aaaa à hh:mm),
+    categories:[8,7,4] (Données accessibles depuis l'uri https://transiscope.gogocarto.fr/api/gogocartojs-conf.json) (plus de détails sur la page wiki des catégories)
+    website: string (site de l'entité),
+    abstract: string (descriptif de l'entité),
+    updatedAt: date (dd/mm/aaaa à hh:mm),
+    commitment: string (vide),
+    showUrl: string (pour afficher la fiche de l'entité),
+}]
 ```
