@@ -57,7 +57,7 @@ data: [{
     },
     createdAt: date (dd/mm/aaaa à hh:mm),
     updatedAt: date (dd/mm/aaaa à hh:mm),
-    categories:[8,7,4] (Données accessibles depuis l'uri https://transiscope.gogocarto.fr/api/gogocartojs-conf.json) (plus de détails sur la page wiki des catégories)
+    categories:[8,7,4] (plus de détails sur la page wiki des catégories)
     website: string (site de l'entité),
     abstract: string (descriptif de l'entité),
     updatedAt: date (dd/mm/aaaa à hh:mm),
