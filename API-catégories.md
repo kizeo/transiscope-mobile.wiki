@@ -14,4 +14,4 @@ Ainsi, le couple 3 & 4 correspond au domaine ayant l'id 3 et à la sous-catégor
 
 Enfin, le dernier élément du tableau correspond à la source.
 
-Les id sont uniques, que ce soit pour les catégories ou sous catégories.
+Les id sont uniques, que ce soit pour les catégories ou les sous catégories.
